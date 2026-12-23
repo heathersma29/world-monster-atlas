@@ -1,0 +1,70 @@
+
+/* 全站基礎設定 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 60px 8%;
+    background-color: #121916;
+    color: #E8DCC3;
+    font-family: "Noto Serif TC", "Microsoft JhengHei", serif;
+    line-height: 1.8;
+}
+
+/* 網站主標題 */
+h1 {
+    color: #C4A46A;
+    font-size: clamp(36px, 6vw, 64px);
+    letter-spacing: 6px;
+    margin-bottom: 0;
+}
+
+/* 次級標題 */
+h2 {
+    color: #C4A46A;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+/* 文字段落 */
+p {
+    font-size: 17px;
+    color: #E8DCC3;
+}
+
+/* 分隔線 */
+hr {
+    border: 0;
+    height: 1px;
+    background: #C4A46A;
+    opacity: 0.4;
+    margin: 40px 0;
+}
+
+/* 妖怪清單 */
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* 妖怪卡片 */
+li {
+    background-color: #202C25;
+    border: 1px solid #C4A46A;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* 滑鼠移入效果 */
+li:hover {
+    transform: translateY(-6px);
+    background-color: #344538;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
