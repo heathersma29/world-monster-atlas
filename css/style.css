@@ -68,3 +68,91 @@ li:hover {
     background-color: #344538;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }
+/* =========================
+   網站頁首與導覽選單
+========================= */
+
+.site-header {
+    background: #19231d;
+    border-bottom: 1px solid #74613d;
+    padding: 20px 24px;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+/* 網站識別 */
+
+.site-logo {
+    color: #c8ab70;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.site-logo span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* 導覽選單 */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.main-nav a,
+.main-nav .nav-pending {
+    color: #d4cdbd;
+    font-size: 14px;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: #e3c98e;
+    border-bottom: 2px solid #c8ab70;
+}
+
+.main-nav a:focus-visible {
+    outline: 2px solid #e3c98e;
+    outline-offset: 5px;
+}
+
+.main-nav .nav-pending {
+    opacity: 0.65;
+}
+
+/* RWD 行動裝置 */
+
+@media (max-width: 768px) {
+
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .main-nav {
+        gap: 12px 18px;
+    }
+
+    .main-nav a,
+    .main-nav .nav-pending {
+        font-size: 13px;
+    }
+}
