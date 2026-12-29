@@ -156,3 +156,25 @@ li:hover {
         font-size: 13px;
     }
 }
+/* 首頁妖怪卡片超連結 */
+#monster-list li:has(> a) {
+    padding: 0;
+}
+
+#monster-list li > a {
+    display: block;
+    padding: 30px 20px;
+    color: #E8DCC3;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: color 0.3s ease;
+}
+
+#monster-list li > a:hover {
+    color: #C4A46A;
+}
+
+#monster-list li > a:focus-visible {
+    outline: 2px solid #C4A46A;
+    outline-offset: 4px;
+}
