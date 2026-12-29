@@ -2,8 +2,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+    <!-- 網站首頁 -->
     <url>
         <loc>https://heathersma29.github.io/world-monster-atlas/</loc>
+        <lastmod>2026-12-29</lastmod>
+    </url>
+
+    <!-- 中國：九尾狐 -->
+    <url>
+        <loc>https://heathersma29.github.io/world-monster-atlas/monsters/nine-tailed-fox.html</loc>
+        <lastmod>2026-12-29</lastmod>
     </url>
 
 </urlset>
