@@ -1,0 +1,125 @@
+/* ==========================================
+   WORLD MONSTER ATLAS
+   Design System v1.0
+   世界妖怪圖錄｜全站設計系統
+========================================== */
+
+:root {
+
+    /* =====================
+       01. 品牌色彩
+    ===================== */
+
+    --color-bg: #121916;
+    --color-surface: #19231D;
+    --color-card: #202C25;
+
+    --color-primary: #C4A46A;
+    --color-primary-light: #E3C98E;
+
+    --color-text: #E8DCC3;
+    --color-text-muted: #B5AD9B;
+
+    --color-hover: #344538;
+    --color-border: #74613D;
+
+
+    /* =====================
+       02. 字體設定
+    ===================== */
+
+    --font-heading:
+        "Noto Serif TC",
+        "Microsoft JhengHei",
+        serif;
+
+    --font-body:
+        "Noto Serif TC",
+        "Microsoft JhengHei",
+        serif;
+
+    --font-english:
+        "Cinzel",
+        "Georgia",
+        serif;
+
+    --font-ui:
+        "Noto Sans TC",
+        "Microsoft JhengHei",
+        sans-serif;
+
+
+    /* =====================
+       03. 字體尺寸
+    ===================== */
+
+    --text-h1: clamp(36px, 6vw, 64px);
+    --text-h2: clamp(26px, 4vw, 36px);
+    --text-h3: clamp(20px, 3vw, 24px);
+
+    --text-body: 17px;
+    --text-small: 14px;
+    --text-caption: 13px;
+
+    --line-height-body: 1.8;
+    --line-height-heading: 1.4;
+
+
+    /* =====================
+       04. 間距系統
+    ===================== */
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+    --space-9: 96px;
+
+
+    /* =====================
+       05. 圓角設定
+    ===================== */
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+
+
+    /* =====================
+       06. 陰影設定
+    ===================== */
+
+    --shadow-sm:
+        0 4px 12px rgba(0, 0, 0, 0.15);
+
+    --shadow-md:
+        0 8px 24px rgba(0, 0, 0, 0.3);
+
+    --shadow-lg:
+        0 16px 48px rgba(0, 0, 0, 0.4);
+
+
+    /* =====================
+       07. 版面寬度
+    ===================== */
+
+    --container-sm: 760px;
+    --container-md: 960px;
+    --container-lg: 1200px;
+    --container-xl: 1440px;
+
+
+    /* =====================
+       08. 動畫速度
+    ===================== */
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+
+}
